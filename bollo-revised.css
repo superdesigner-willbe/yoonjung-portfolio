@@ -125,6 +125,7 @@
   text-transform: capitalize;
 }
 .bollo-heading .bollo-label { margin-bottom: 6px; }
+.bollo-label-verbatim { text-transform: none; }
 .bollo-lead,
 .bollo-experiences h3,
 .bollo-exploration h3,
