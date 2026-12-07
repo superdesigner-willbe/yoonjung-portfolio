@@ -56,13 +56,11 @@
   gap: 7px;
   padding: 50px 10px 16px;
   color: var(--bollo-muted);
-  font: 400 16px/1.5 var(--bollo-sans);
 }
 
 .bollo-section-nav a { width: fit-content; }
 .bollo-section-nav a:hover,
 .bollo-section-nav a[aria-current="location"] { color: var(--bollo-text); }
-.bollo-section-nav a[aria-current="location"] { font-weight: 590; }
 .bollo-nav-child { margin-inline-start: 10px; }
 
 .bollo-story {
@@ -115,6 +113,7 @@
 
 .bollo-hero { border: 0; min-height: 0; }
 .bollo-heading { display: grid; gap: 10px; }
+.bollo-section-nav,
 .bollo-label,
 .bollo-counts p,
 .bollo-tab,
