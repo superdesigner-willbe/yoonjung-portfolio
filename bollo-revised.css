@@ -24,7 +24,7 @@
 }
 
 .bollo-revised .brand {
-  font: 400 20px/1.5 var(--bollo-sans);
+  font: 590 20px/1.5 var(--bollo-sans);
   color: var(--bollo-text);
 }
 
@@ -116,12 +116,18 @@
 .bollo-hero { border: 0; min-height: 0; }
 .bollo-heading { display: grid; gap: 10px; }
 .bollo-label,
-.bollo-counts p {
-  color: var(--bollo-muted);
-  font-size: 14px;
+.bollo-counts p,
+.bollo-tab,
+.bollo-sensors,
+.bollo-revised .site-footer .home-credits small {
+  font-size: 16px;
   font-weight: 510;
   line-height: 1.4;
-  letter-spacing: .28px;
+  letter-spacing: .02em;
+}
+.bollo-label,
+.bollo-counts p {
+  color: var(--bollo-muted);
   text-transform: capitalize;
 }
 .bollo-heading .bollo-label { margin-bottom: 6px; }
@@ -246,10 +252,6 @@
 .bollo-sensors {
   position: relative;
   aspect-ratio: 395 / 515;
-  font-size: 14px;
-  font-weight: 510;
-  line-height: 1.4;
-  letter-spacing: .28px;
   text-transform: capitalize;
 }
 .bollo-sensors > div { position: absolute; }
@@ -404,6 +406,4 @@
 }
 .bollo-revised .site-footer .home-credits small {
   color: var(--bollo-muted);
-  font: 510 14px/1.4 var(--bollo-sans);
-  letter-spacing: .28px;
 }
