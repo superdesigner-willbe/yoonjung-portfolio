@@ -334,7 +334,7 @@
 .bollo-crop { position: relative; aspect-ratio: var(--ratio, 16 / 9); overflow: hidden; border-radius: 10px; }
 .bollo-crop img { position: absolute; width: var(--w, 100%); height: var(--h, 100%); left: var(--x, 0); top: var(--y, 0); max-width: none; object-fit: cover; }
 .bollo-exploration { container-type: inline-size; }
-.bollo-exploration .bollo-subgroup { grid-template-columns: minmax(0, 160fr) minmax(0, 830fr); grid-template-areas: "heading photos"; align-items: start; }
+.bollo-exploration .bollo-subgroup { grid-template-columns: minmax(0, 160fr) minmax(0, 830fr); grid-template-areas: "heading photos"; align-items: end; }
 .bollo-exploration .bollo-subgroup:last-child { grid-template-columns: minmax(0, 830fr) minmax(0, 160fr); grid-template-areas: "photos heading"; }
 .bollo-exploration h3 { grid-area: heading; color: var(--bollo-text); }
 .bollo-exploration h3 strong { color: var(--bollo-primary); font-weight: 590; }
