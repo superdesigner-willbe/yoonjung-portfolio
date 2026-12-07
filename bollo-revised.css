@@ -202,12 +202,15 @@
   margin: 0;
   padding-inline: 10px;
 }
-.bollo-modes figcaption img {
+.bollo-modes figcaption picture {
   width: 65%;
+  margin-inline: auto;
+}
+.bollo-modes figcaption img {
+  width: 100%;
   aspect-ratio: 3 / 2;
   height: auto;
   object-fit: contain;
-  margin-inline: auto;
 }
 .bollo-modes figure > img {
   width: 100%;
